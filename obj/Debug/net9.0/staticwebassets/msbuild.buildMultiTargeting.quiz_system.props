@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\quiz_system.props" />
+</Project>
